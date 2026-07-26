@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Local environment variables
+.env
+.env.*
+!.env.example
+
+# Spring / Gradle
+chat-api/.gradle/
+chat-api/build/
+
+# Next.js / Node.js
+chat-web/node_modules/
+chat-web/.next/
+chat-web/out/
+chat-web/.env*
+!chat-web/.env.example
+
+# Logs
+*.log
