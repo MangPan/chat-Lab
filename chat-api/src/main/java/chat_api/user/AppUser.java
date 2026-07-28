@@ -45,7 +45,6 @@ public class AppUser {
     private Instant createdAt;
 
     protected AppUser(){}
-
     public AppUser(String email, String passwordHash, String nickName){
         this.email = email;
         this.passwordHash = passwordHash;
